@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="2048" viewBox="0 0 2048 2048">
+  <text text-anchor="middle" x="1024" y="452" font-family="Liberation Sans" font-size="45" font-weight="bold" fill="white">Wed Apr 1</text>
+  <g fill="none" stroke="#fff" stroke-width="36">
+    <path d="M816 758 V794 Q816 850 869 850 Q922 850 922 794 L922 555 Q922 499 869 499 Q816 499 816 555 L816 656 Q816 708 869 708 Q922 708 922 656"/>
+    <path d="M1147 767 L1029 767 L1090 514 H1119 V867" stroke-linejoin="round"/>
+    <path d="M1160 544 L1207 514 H1222 V867"/>
+  </g>
+  <circle fill="white" cx="978" cy="602" r="21"/><circle fill="white" cx="978" cy="770" r="21"/>
+</svg>
